@@ -2,19 +2,17 @@
   
 ![my](https://files.catbox.moe/yga40y.gif)\
 ![](https://www.mazeguy.net/flags/malaysia.gif)\
-★ - [![](https://img.shields.io/badge/Strawpage-red?style=plastic&color=red "Sign my straw!!")](https://m4laysia.straw.page) | [![](https://img.shields.io/badge/Atabook-blue?style=plastic "Sign my ata!!!")](https://malaysia.atabook.org/) | [![](https://img.shields.io/badge/Color-My_Tree-green?style=plastic&labelColor=red)](https://colormytree.me/2026/01M99HZ70ASBP6P2FWSG4RVBYQ) - ★\
+★ - [![](https://img.shields.io/badge/Strawpage-red?style=plastic&color=red "Sign my straw!!")](https://m4laysia.straw.page) | [![](https://img.shields.io/badge/Atabook-blue?style=plastic "Sign my ata!!!")](https://malaysia.atabook.org/) - ★\
 ![](https://komarev.com/ghpvc/?username=aphmalaysia&color=green&style=plastic&label=Sightseers "Hello there!") ![](https://img.shields.io/github/followers/aphmalaysia?style=plastic&logoColor=green&label=The+sultan's+loyal+warriors&color=green "Is your loyalty as legendary as Hang Tuah's?")\
 ![](https://img.shields.io/badge/-Malaysian%20Patriot-C60000?style=plastic&logo=macys&logoColor=yellow&labelColor=000063 "Saya anak Malaysia!") ![](https://img.shields.io/badge/-Garry's%20mod%20Fanatic-029EE9?style=plastic&logo=Steam&labelColor=112847 "371.4 hours on record.. sweats") ![](https://img.shields.io/badge/-Cult%20of%20the%20Lamb%20Devotee-CD292E?style=plastic&logo=Steam&labelColor=112847 "114.7 hours on record") ![](https://img.shields.io/badge/-Saiki's%20%CE%A8--chic%20powers-F43698?style=plastic&label=%CE%A8&labelColor=45D72F "Get it? because Ψ is pronounced sai just like in Saiki and psychic? No? Okay.") ![](https://img.shields.io/badge/DC%20Comics%20Enthusiast-0476F2?style=plastic&logo=dcentertainment "Reading comics was the best choice ever") ![](https://img.shields.io/badge/Green%20Lantern%20Corps-green?style=plastic&label=%EA%97%9E&labelColor=green "Let those who worship evil's might... Beware my power, Green Lantern's light!") [![](https://img.shields.io/badge/Tyler%2C%20the%20Creator-%2379B3E0?style=plastic&label=%E2%99%AB&labelColor=%2379B3E0 "Colourful you are. Yeah, that won't stop. You're my favourite crayon in the box.")](https://www.youtube.com/watch?v=kpVpEnP7ELM) ![](https://img.shields.io/badge/Shepherd_of_sheep-white?style=plastic&logo=tangled&logoColor=white&labelColor=black
  "I wool always love ewe") ![](https://img.shields.io/badge/%231%20Green%20Lover-green?style=plastic&logo=githubsponsors&logoColor=white "Lmaoaoaoaoao i love this colour pls im crazy for it")\
 [pt-hall-of-media](https://github.com/pt-hall-of-media)
 ![](https://files.catbox.moe/2n9kgv.png)\
 **BYI**\
-I roam every part of the map. I have no fixed resting place. I am a nomad.\
-Dude I don't even log on anymore lololololololololol.\
-I'm only around for gift collection\
-Daulat, tuanku\
+sometimes i'll be offtab so it's best if you whisper so i can see ur message\
+sorry if i dont talk much im awkward as hell bra 😭😭😭✌️\
+i barely log on bcus i'm legit only free during the weekends\
 -------------------------------\
-
 ![](https://files.catbox.moe/jg80nj.webp)\
 [![spotify-github-profile](https://spotify-github-profile.kittinanx.com/api/view?uid=31yka5tpza2zx7nuylpbowl3q5fe&cover_image=true&theme=novatorem&show_offline=false&background_color=121212&interchange=true&profanity=false&hide_remaster=false&bar_color=f7f706&bar_color_cover=false)](https://spotify-github-profile.kittinanx.com/api/view?uid=31yka5tpza2zx7nuylpbowl3q5fe&redirect=true)\
 "هاي سي جبت، *برڤاد-ڤاداله* اڠکاو ممبونوه اورڠ بريبو-ريبو اين، کران اڠکاو ڤون اکن ماتي" - لقسامان هڠ تواه
